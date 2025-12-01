@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Informasi Komite</title>
+
+    <style>
+        * { margin:0; padding:0; font-family:Poppins, sans-serif; box-sizing:border-box; }
+        body { background:linear-gradient(135deg,#dff1ff,#e8eaf6); animation:fadeIn 1s; }
+
+        header {
+            background: linear-gradient(135deg,#0066cc,#0099ff);
+            padding:25px; color:white; text-align:center;
+            box-shadow:0 3px 10px rgba(0,0,0,.2);
+            animation:slideDown .8s;
+        }
+
+        nav {
+            background:white; padding:15px; display:flex;
+            justify-content:center; gap:20px;
+            border-bottom:1px solid #ddd; position:sticky; top:0;
+        }
+        nav a {
+            text-decoration:none; padding:8px 15px; border-radius:6px;
+            color:#0066cc; font-weight:600; transition:.3s;
+        }
+        nav a:hover { background:#0077cc; color:white; transform:translateY(-3px); }
+
+        .container {
+            width:80%; background:white; margin:40px auto;
+            padding:25px; border-radius:15px;
+            box-shadow:0 4px 15px rgba(0,0,0,.1);
+            animation:fadeUp .8s;
+        }
+
+        .price-box {
+            background:#f0f8ff; padding:15px; border-radius:10px;
+            margin:10px 0; border-left:5px solid #0077cc;
+            transition:.3s;
+        }
+        .price-box:hover {
+            transform:scale(1.03); box-shadow:0 5px 15px rgba(0,0,0,.15);
+        }
+
+        footer {
+            background:#0066cc; color:white; padding:10px; text-align:center; margin-top:40px;
+        }
+
+        @keyframes fadeIn { from{opacity:0;} to{opacity:1;} }
+        @keyframes slideDown { from{opacity:0; transform:translateY(-40px);} to{opacity:1; transform:translateY(0);} }
+        @keyframes fadeUp { from{opacity:0; transform:translateY(40px);} to{opacity:1; transform:translateY(0);} }
+
+        @media(max-width:768px){ .container{width:90%;} nav{flex-wrap:wrap;} }
+    </style>
+</head>
+<body>
+
+<header><h1>Informasi Pembayaran Komite</h1></header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="informasi.html">Informasi</a>
+    <a href="pembayaran.html">Pembayaran</a>
+    <a href="konfirmasi.html">Konfirmasi</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="riwayat.html">Riwayat</a>
+</nav>
+
+<div class="container">
+    <h2 style="color:#0077cc;">Rincian Biaya Komite</h2>
+
+    <div class="price-box">SD : <b>Rp 100.000</b> / bulan / No Pembayaran : 0000-0000-0000</div>
+    <div class="price-box">SMP : <b>Rp 150.000</b> / bulan / No Pembayaran : 1111-1111-1111</div>
+    <div class="price-box">SMA : <b>Rp 200.000</b> / bulan / No Pembayaran : 2222-2222-2222</div>
+</div>
+
+<footer>© 2025 Sistem Pembayaran Komite</footer>
+
+</body>
+</html>

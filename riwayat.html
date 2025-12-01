@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Riwayat Pembayaran</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Poppins, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #dff1ff, #e8eaf6);
+            animation: fadeIn 1s;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0066cc, #0099ff);
+            padding: 25px;
+            color: white;
+            text-align: center;
+            animation: slideDown 0.8s;
+        }
+
+        nav {
+            background: white;
+            padding: 15px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            border-bottom: 1px solid #ddd;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 6px;
+            color: #0077cc;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background: #0077cc;
+            color: white;
+            transform: translateY(-3px);
+        }
+
+        .container {
+            width: 85%;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,.1);
+            animation: fadeUp 0.8s;
+        }
+
+        .container h2 {
+            color: #0077cc;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            overflow: hidden;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,.1);
+        }
+
+        th {
+            background: #0077cc;
+            color: white;
+            padding: 12px;
+            font-size: 16px;
+        }
+
+        td {
+            padding: 12px;
+            background: #f8fbff;
+            border-bottom: 1px solid #e0e0e0;
+            transition: 0.3s;
+        }
+
+        tr:hover td {
+            background: #e8f4ff;
+            transform: scale(1.01);
+        }
+
+        footer {
+            background: #0066cc;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 40px;
+        }
+
+        /* Animations */
+        @keyframes fadeIn { from { opacity:0; } to { opacity:1; } }
+        @keyframes fadeUp { from { transform:translateY(40px); opacity:0; } 
+                            to { transform:translateY(0); opacity:1; } }
+        @keyframes slideDown { from{opacity:0;transform:translateY(-40px);} 
+                               to{opacity:1;transform:translateY(0);} }
+
+        @media(max-width: 768px) {
+            .container { width: 95%; }
+            table { font-size: 14px; }
+        }
+
+    </style>
+</head>
+<body>
+
+<header><h1>Riwayat Pembayaran Komite</h1></header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="informasi.html">Informasi</a>
+    <a href="pembayaran.html">Pembayaran</a>
+    <a href="konfirmasi.html">Konfirmasi</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="riwayat.html">Riwayat</a>
+</nav>
+
+<div class="container">
+    <h2>Riwayat Pembayaran Siswa</h2>
+
+    <table>
+        <tr>
+            <th>Nama Siswa</th>
+            <th>Kelas</th>
+            <th>Tanggal</th>
+            <th>Nominal</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Andi Pratama</td>
+            <td>SMP</td>
+            <td>02 Jan 2025</td>
+            <td>Rp 150.000</td>
+            <td style="color:green;"><b>Berhasil</b></td>
+        </tr>
+
+        <tr>
+            <td>Siti Nurhaliza</td>
+            <td>SMA</td>
+            <td>05 Jan 2025</td>
+            <td>Rp 200.000</td>
+            <td style="color:green;"><b>Berhasil</b></td>
+        </tr>
+
+        <tr>
+            <td>Budi Raharjo</td>
+            <td>SD</td>
+            <td>10 Jan 2025</td>
+            <td>Rp 100.000</td>
+            <td style="color:orange;"><b>Menunggu</b></td>
+        </tr>
+
+        <tr>
+            <td>Nadia Lestari</td>
+            <td>SMP</td>
+            <td>12 Jan 2025</td>
+            <td>Rp 150.000</td>
+            <td style="color:red;"><b>Ditolak</b></td>
+        </tr>
+    </table>
+</div>
+
+<footer>
+    © 2025 Sistem Pembayaran Komite
+</footer>
+
+</body>
+</html>

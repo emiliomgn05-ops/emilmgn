@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kontak Sekolah</title>
+
+    <style>
+        *{margin:0;padding:0;font-family:Poppins,sans-serif;box-sizing:border-box;}
+        body{background:linear-gradient(135deg,#e0f3ff,#f0f3ff);animation:fadeIn 1s;}
+
+        header{background:linear-gradient(135deg,#0066cc,#0099ff);
+            padding:25px;color:white;text-align:center;animation:slideDown .8s;}
+
+        nav{
+            background:white;padding:15px;display:flex;gap:20px;
+            justify-content:center;border-bottom:1px solid #ddd;position:sticky;top:0;
+        }
+        nav a{
+            text-decoration:none;color:#0077cc;font-weight:600;padding:8px 15px;
+            border-radius:6px;transition:.3s;
+        }
+        nav a:hover{background:#0077cc;color:white;transform:translateY(-3px);}
+
+        .container{
+            width:70%;background:white;margin:40px auto;padding:30px;
+            border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);
+            animation:fadeUp .8s;
+        }
+
+        .contact-card{
+            background:#f7fbff;padding:20px;border-radius:10px;
+            box-shadow:0 3px 10px rgba(0,0,0,.1);
+            transition:.3s;
+        }
+        .contact-card:hover{
+            transform:scale(1.03);box-shadow:0 5px 15px rgba(0,0,0,.15);
+        }
+
+        footer{background:#0066cc;color:white;text-align:center;padding:10px;margin-top:40px;}
+
+        @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+        @keyframes slideDown{from{opacity:0;transform:translateY(-40px);}to{opacity:1;transform:translateY(0);}}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+    </style>
+</head>
+<body>
+
+<header><h1>Kontak Sekolah</h1></header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="informasi.html">Informasi</a>
+    <a href="pembayaran.html">Pembayaran</a>
+    <a href="konfirmasi.html">Konfirmasi</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="riwayat.html">Riwayat</a>
+</nav>
+
+<div class="container">
+    <div class="contact-card">
+        <h2 style="color:#0077cc;">Hubungi Kami</h2>
+        <p>Email: <b>admin@sekolah.com</b></p>
+        <p>Telepon: <b>0812-3456-7890</b></p>
+        <p>Alamat: Jl. Pendidikan No. 123, Indonesia</p>
+    </div>
+</div>
+
+<footer>© 2025 Sistem Pembayaran Komite</footer>
+
+</body>
+</html>

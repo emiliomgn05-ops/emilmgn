@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Pembayaran Komite</title>
+
+    <style>
+        *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+        body{background:linear-gradient(135deg,#dceeff,#f5f8ff);animation:fadeIn 1s;}
+
+        header{background:linear-gradient(135deg,#0066cc,#0099ff);
+            padding:25px;color:white;text-align:center;animation:slideDown .8s;}
+
+        nav{background:white;padding:15px;display:flex;gap:20px;
+            justify-content:center;border-bottom:1px solid #ddd;position:sticky;top:0;}
+
+        nav a{text-decoration:none;color:#0077cc;font-weight:600;padding:8px 15px;
+            border-radius:6px;transition:.3s;}
+        nav a:hover{background:#0077cc;color:white;transform:translateY(-3px);}
+
+        .container{
+            width:80%;background:white;margin:40px auto;padding:30px;
+            border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);
+            animation:fadeUp .8s;
+        }
+
+        input,select{
+            width:100%;padding:12px;margin:10px 0;
+            border:1px solid #ccc;border-radius:8px;transition:.3s;
+        }
+        input:focus,select:focus{
+            border-color:#0077cc;box-shadow:0 0 8px rgba(0,119,204,.4);
+        }
+
+        button{
+            background:#0077cc;color:white;padding:12px 20px;border:none;
+            border-radius:8px;cursor:pointer;font-size:16px;font-weight:600;
+            transition:.3s;margin-top:10px;
+        }
+        button:hover{
+            background:#005fa3;transform:scale(1.05);
+            box-shadow:0 5px 15px rgba(0,0,0,.2);
+        }
+
+        footer{background:#0066cc;color:white;text-align:center;padding:10px;margin-top:40px;}
+
+        @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+        @keyframes slideDown{from{opacity:0;transform:translateY(-40px);}to{opacity:1;transform:translateY(0);}}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+
+        @media(max-width:768px){.container{width:90%;}}
+    </style>
+</head>
+<body>
+
+<header><h1>Form Pembayaran Komite</h1></header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="informasi.html">Informasi</a>
+    <a href="pembayaran.html">Pembayaran</a>
+    <a href="konfirmasi.html">Konfirmasi</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="riwayat.html">Riwayat</a>
+</nav>
+
+<div class="container">
+    <h2 style="color:#0077cc;">Isi Form Pembayaran</h2>
+
+    <form action="konfirmasi.html">
+        <label>Nama Siswa:</label>
+        <input type="text" required>
+
+        <label>Jenjang:</label>
+        <select required>
+            <option>SD</option>
+            <option>SMP</option>
+            <option>SMA</option>
+        </select>
+
+        <label>Nominal Pembayaran:</label>
+        <input type="number" required>
+
+        <label>Bukti Pembayaran:</label>
+        <input type="file">
+
+        <button type="submit">Kirim Pembayaran</button>
+    </form>
+</div>
+
+<footer>© 2025 Sistem Pembayaran Komite</footer>
+
+</body>
+</html>

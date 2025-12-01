@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Konfirmasi Pembayaran</title>
+
+    <style>
+        *{margin:0;padding:0;font-family:Poppins,sans-serif;box-sizing:border-box;}
+        body{background:linear-gradient(135deg,#dff8ff,#eef3ff);animation:fadeIn 1s;}
+
+        header{background:linear-gradient(135deg,#0066cc,#0099ff);
+            padding:25px;color:white;text-align:center;animation:slideDown .8s;}
+
+        nav{
+            background:white;padding:15px;display:flex;gap:20px;
+            justify-content:center;border-bottom:1px solid #ddd;position:sticky;top:0;
+        }
+        nav a{
+            text-decoration:none;color:#0077cc;font-weight:600;padding:8px 15px;
+            border-radius:6px;transition:.3s;
+        }
+        nav a:hover{background:#0077cc;color:white;transform:translateY(-3px);}
+
+        .container{
+            width:70%;background:white;margin:40px auto;padding:30px;
+            border-radius:15px;box-shadow:0 4px 15px rgba(0,0,0,.1);
+            animation:fadeUp .8s;text-align:center;
+        }
+
+        .checkmark{
+            font-size:80px;color:#00b894;
+            animation:pop .6s ease;
+        }
+
+        @keyframes pop{
+            0%{transform:scale(0);}
+            80%{transform:scale(1.2);}
+            100%{transform:scale(1);}
+        }
+
+        footer{
+            background:#0066cc;color:white;text-align:center;padding:10px;margin-top:40px;
+        }
+
+        @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+        @keyframes slideDown{from{opacity:0;transform:translateY(-40px);}to{opacity:1;transform:translateY(0);}}
+        @keyframes fadeUp{from{opacity:0;transform:translateY(40px);}to{opacity:1;transform:translateY(0);}}
+    </style>
+</head>
+<body>
+
+<header><h1>Konfirmasi Pembayaran</h1></header>
+
+<nav>
+    <a href="index.html">Beranda</a>
+    <a href="informasi.html">Informasi</a>
+    <a href="pembayaran.html">Pembayaran</a>
+    <a href="konfirmasi.html">Konfirmasi</a>
+    <a href="kontak.html">Kontak</a>
+    <a href="riwayat.html">Riwayat</a>
+</nav>
+
+<div class="container">
+    <div class="checkmark">✔</div>
+    <h2>Pembayaran Berhasil Dikirim!</h2>
+    <p>Terima kasih! Admin akan memverifikasi dalam waktu dekat.</p>
+</div>
+
+<footer>© 2025 Sistem Pembayaran Komite</footer>
+
+</body>
+</html>
